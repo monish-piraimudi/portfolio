@@ -1,0 +1,21 @@
+# Keep the public GitHub Pages repository focused on the website.
+# The source archive contains historical resumes and cover letters that should
+# remain local unless they are intentionally selected for publication.
+/10162025 Resume/
+/Apple Resume/
+/Cover Letters/
+/CV/
+/Ford Resume/
+/FormLabs/
+/GlobalFoundries/
+/LLNL/
+/MACOM/
+/Marathon Fusion/
+/Saint Gobain/
+/Sonoco/
+/Tesla Resume/
+/*.docx
+/*.pdf
+/SARATECH APP.pdf
+/assets/*.pdf
+!/assets/Monish-Piraimudi-Resume.pdf
