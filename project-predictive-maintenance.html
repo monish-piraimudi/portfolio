@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Predictive maintenance research using time-series foundation models and small language model agents grounded in equipment knowledge.">
+  <title>Predictive Maintenance + SLM Agents — Monish Piraimudi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header"><div class="shell nav-wrap"><a class="wordmark" href="index.html"><span class="wordmark-mark">MP</span><span class="wordmark-text">Monish Piraimudi<small>Manufacturing + Physical AI</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="index.html#about">About</a><a href="index.html#projects" aria-current="page">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#publications">Publications</a><a class="nav-resume" href="resume.html">Resume <span aria-hidden="true">↗</span></a></nav></div></header>
+
+  <main id="main-content">
+    <section class="case-hero shell">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html#projects">Selected work</a><span>/</span><span>01 · Predictive maintenance</span></nav>
+      <div class="case-heading-grid">
+        <div class="case-heading">
+          <p class="case-label">Time-series foundation models + small language model agents</p>
+          <h1>Forecasting degradation. <em>Grounding the diagnosis.</em></h1>
+          <p>A connected research framework that predicts equipment degradation from sensor histories and retrieves structured evidence for root-cause analysis.</p>
+          <div class="tag-row"><span>TSFM + TS-JEPA</span><span>SLM agents</span><span>Ontological KG-RAG</span><span>Optimal stopping</span></div>
+        </div>
+        <dl class="case-facts">
+          <div><dt>My role</dt><dd>Data pipelines, model evaluation, retrieval architecture, and agent design</dd></div>
+          <div><dt>Timeline</dt><dd>February 2026—Present</dd></div>
+          <div><dt>Setting</dt><dd>Panat Lab · CMU Nanofab</dd></div>
+          <div><dt>Status</dt><dd>Ongoing research under Prof. Rahul Panat</dd></div>
+        </dl>
+      </div>
+      <figure class="case-hero-media"><img src="assets/media/predictive-maintenance.svg" alt="Multichannel sensor histories feed a degradation forecast and an evidence knowledge graph"><figcaption>Research concept: connect multiscale forecasts to typed equipment evidence so predictions can support a defensible diagnostic decision.</figcaption></figure>
+    </section>
+
+    <section class="metric-strip shell" aria-label="Project at a glance">
+      <div class="metric"><strong>10+</strong><span>Years of equipment logs</span></div>
+      <div class="metric"><strong>800+</strong><span>Thin-film deposition runs</span></div>
+      <div class="metric"><strong>31</strong><span>Sensor channels at 1 Hz</span></div>
+      <div class="metric"><strong>13</strong><span>Unique anomalous runs</span></div>
+    </section>
+
+    <div class="case-layout shell">
+      <aside class="case-toc"><div class="case-toc-inner"><h2>Case study</h2><nav aria-label="On this page"><a href="#context">Context + social value</a><a href="#objective">Research objective</a><a href="#methods">Methods + my role</a><a href="#results">Results</a><a href="#evaluation">Evaluation + next steps</a></nav><h2>Skills demonstrated</h2><div class="tag-row"><span>Python</span><span>PyTorch</span><span>Time series</span><span>RAG</span><span>Agents</span><span>Control</span></div></div></aside>
+      <article class="case-content">
+        <section id="context">
+          <p class="section-kicker">01 / Introduction</p>
+          <h2>Why reliability needs more than an alarm</h2>
+          <p>Semiconductor manufacturing depends on thin-film tools whose degradation can interrupt production, waste material, and delay downstream work. Failures are rare, but their cost is not. A useful maintenance system must provide enough warning for an engineer to act.</p>
+          <p>Warning alone does not identify a remedy. Engineers still cross-reference sensor trends, maintenance records, and manuals from different vendors. Similar terminology across tools can cause irrelevant retrieval, while long diagnostic searches consume time and obscure the evidence behind a conclusion.</p>
+        </section>
+        <section id="objective">
+          <p class="section-kicker">02 / Objective</p>
+          <h2>Connect prediction to explanation</h2>
+          <div class="objective-box"><p>Develop two connected capabilities: <strong>long-horizon degradation forecasting when failure labels are scarce</strong>, and <strong>edge-deployable SLM agents that perform evidence-grounded root-cause analysis</strong>. The long-term objective is proactive feedforward control.</p></div>
+        </section>
+        <section id="methods">
+          <p class="section-kicker">03 / Methods</p>
+          <h2>Three layers, from signals to decisions</h2>
+          <h3>1. Build a usable research dataset</h3>
+          <p>I engineered digitization and correlation pipelines for more than ten years of CMU Nanofab equipment logs. The resulting dataset covers <strong>800+ thin-film deposition runs</strong>, each with 31 sensor channels sampled at 1 Hz.</p>
+          <h3>2. Evaluate forecasts across timescales</h3>
+          <p>The modeling plan compares time-series foundation models and TS-JEPA with recurrent networks and statistical process-control baselines. Comparisons at fixed false-positive rates will test whether learned representations extend the reliable forecast horizon.</p>
+          <p>Abrupt faults and gradual drift require different temporal resolution. I am investigating adaptive tokenization that preserves short fault precursors without losing long-term degradation. An optimal-stopping formulation will assign costs to false alarms and missed failures before selecting an alert threshold.</p>
+          <h3>3. Ground diagnosis in equipment structure</h3>
+          <p>Standard vector retrieval can mix documentation for similar machines from different vendors. I built an ontological knowledge-graph retrieval pipeline that stores typed entities and explicit relationships, preserving tool identity and supporting multi-hop queries.</p>
+          <p>Small language models use this structure to retrieve evidence and compare root-cause hypotheses. Ongoing agent work examines autonomous graph updates, diagnostic test selection, uncertainty-aware deferral, and hierarchical multi-agent workflows for design of experiments.</p>
+          <p><strong>My contribution:</strong> I developed the data pipelines, designed the forecasting experiments, and architected the knowledge-graph and agent workflows under Professor Rahul Panat’s guidance.</p>
+        </section>
+        <section id="results">
+          <p class="section-kicker">04 / Results</p>
+          <h2>The data audit changed the research question</h2>
+          <p>The pipeline unified a decade of heterogeneous logs into 800+ usable runs. That scale initially suggested a rich forecasting dataset. A closer audit found only <strong>13 uniquely anomalous runs</strong>, making extreme class imbalance a central constraint rather than a secondary detail.</p>
+          <p>A preliminary two-dimensional UMAP projection of pretrained TSFM embeddings showed <strong>no clear separation</strong> between nominal and anomalous runs. This result does not support a deployment claim. Instead, it motivates tests of representation quality, augmentation, and transfer before model selection.</p>
+          <p>The diagnostic work also produced an end-to-end agentic framework for design-for-manufacturing automation, documented in the NEXA provisional patent application. Its hierarchical agents decompose engineering requests and ground tasks with retrieval-augmented generation.</p>
+        </section>
+        <section id="evaluation">
+          <p class="section-kicker">05 / Discussion + evaluation</p>
+          <h2>Measure reliability, not presentation quality</h2>
+          <p>The work is effective so far as a <strong>data and systems foundation</strong>: it exposes label scarcity, identifies weak initial representations, and preserves equipment structure during retrieval. It is not yet evidence that foundation models outperform simpler baselines or that an agent can diagnose unseen tools reliably.</p>
+          <p>The next experiments will compare augmentation and transfer strategies against fixed baselines, test adaptive tokenization on abrupt and gradual events, and measure alert quality under explicit operating costs. Agent evaluation will track schema drift, duplicate nodes, dangling edges, retrieval correctness, and performance under inconclusive evidence. A system that recognizes uncertainty and defers to an engineer is safer than one that always supplies an answer.</p>
+        </section>
+      </article>
+    </div>
+
+    <section class="next-project"><div class="shell"><a href="project-lpbf-spatter.html"><div><small>Next project · 02 / Process monitoring</small><strong>Real-time spatter detection in infrared video</strong></div><span class="arrow" aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>© 2026 Monish Piraimudi</span><span>Forecast · Explain · Improve</span><a href="index.html#projects">All projects ↑</a></div></footer>
+</body>
+</html>

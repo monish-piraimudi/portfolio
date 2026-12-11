@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Predictive maintenance and grounded diagnosis</title>
+  <desc id="desc">Multichannel time-series signals flow through a forecasting model and an equipment knowledge graph to support root-cause analysis.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c2428"/><stop offset="1" stop-color="#15373b"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7ed6c8" stop-opacity=".28"/><stop offset="1" stop-color="#7ed6c8" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="650" fill="url(#bg)"/>
+  <g opacity=".5" stroke="#2b4a4e"><path d="M60 130H740M60 220H740M60 310H740M60 400H740M60 490H740"/><path d="M140 80V520M260 80V520M380 80V520M500 80V520M620 80V520M740 80V520"/></g>
+  <path d="M60 400C120 390 150 405 200 368S290 375 340 340 430 350 480 300 570 308 625 255 690 250 740 205V490H60Z" fill="url(#area)"/>
+  <path d="M60 400C120 390 150 405 200 368S290 375 340 340 430 350 480 300 570 308 625 255 690 250 740 205" fill="none" stroke="#7ed6c8" stroke-width="5"/>
+  <path d="M60 445C130 425 165 452 230 416S340 428 405 383 525 396 585 345 680 350 740 300" fill="none" stroke="#64898c" stroke-width="3"/>
+  <path d="M60 342C130 350 190 318 250 337S360 286 430 310 550 252 610 278 680 215 740 236" fill="none" stroke="#4d70a8" stroke-width="3"/>
+  <path d="M740 205C820 172 850 205 930 134" fill="none" stroke="#e45b39" stroke-width="5" stroke-dasharray="12 10"/>
+  <circle cx="740" cy="205" r="9" fill="#0c2428" stroke="#7ed6c8" stroke-width="5"/>
+  <g font-family="monospace" font-size="17" letter-spacing="2" fill="#91a7aa"><text x="60" y="55">MULTICHANNEL SENSOR HISTORY</text><text x="60" y="560">800+ RUNS / 31 CHANNELS / 1 HZ</text><text x="790" y="90">FORECAST</text></g>
+  <g transform="translate(850 255)">
+    <g stroke="#6d8d90" stroke-width="2" fill="none"><path d="M0 60L110 0 220 65 110 135ZM110 135V250M0 60V175L110 250 220 175V65M0 175L110 110 220 175"/></g>
+    <g fill="#175cd3" stroke="#b9d0ff" stroke-width="3"><circle cx="0" cy="60" r="12"/><circle cx="110" cy="0" r="12"/><circle cx="220" cy="65" r="12"/><circle cx="110" cy="135" r="12"/><circle cx="0" cy="175" r="12"/><circle cx="110" cy="250" r="12"/><circle cx="220" cy="175" r="12"/></g>
+    <g fill="#f3f6f2" font-family="sans-serif" font-size="20"><text x="-30" y="225">Evidence</text><text x="70" y="300">Knowledge graph</text><text x="170" y="225">Cause</text></g>
+  </g>
+  <rect x="850" y="565" width="280" height="42" fill="#20474b"/><text x="875" y="593" fill="#7ed6c8" font-family="monospace" font-size="17" letter-spacing="2">GROUNDED RCA</text>
+</svg>

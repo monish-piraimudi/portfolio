@@ -3,31 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Engineering portfolio of Monish Piraimudi, an additive manufacturing researcher focused on process monitoring, materials characterization, and intelligent control.">
-  <meta name="theme-color" content="#101413">
-  <title>Monish Piraimudi — Additive Manufacturing Research</title>
+  <meta name="description" content="Monish Piraimudi researches predictive maintenance, time-series foundation models, small language model agents, and intelligent control for manufacturing systems.">
+  <meta name="theme-color" content="#f5f6f2">
+  <title>Monish Piraimudi — Predictive Maintenance & Physical AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script defer src="site.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-
   <header class="site-header">
     <div class="shell nav-wrap">
       <a class="wordmark" href="index.html" aria-label="Monish Piraimudi home">
         <span class="wordmark-mark">MP</span>
-        <span>MONISH<br><em>PIRAIMUDI</em></span>
+        <span class="wordmark-text">Monish Piraimudi<small>Manufacturing + Physical AI</small></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
         <a href="#about">About</a>
-        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
-        <a href="#research">Research</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-pill" href="resume.html">Resume <span aria-hidden="true">↗</span></a>
-        <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Toggle color theme"><span aria-hidden="true">◐</span></button>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a class="nav-resume" href="resume.html">Resume <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -35,192 +35,253 @@
   <main id="main-content">
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Available for additive manufacturing research roles · Summer 2026</p>
-        <h1 id="hero-title">Making metal<br><span class="accent-text">processes legible.</span></h1>
-        <p class="hero-lede">I am a mechanical engineering researcher translating additive manufacturing signals into better decisions about process stability, material performance, and real-world impact.</p>
+        <p class="eyebrow"><span class="status-dot"></span> Research assistant · Panat Lab · Carnegie Mellon</p>
+        <h1 id="hero-title">Predict failures. Explain causes.<span>Improve control.</span></h1>
+        <p class="hero-lede">I develop <strong>predictive maintenance systems, time-series foundation models, and small language model agents</strong> that help engineers understand and improve complex manufacturing equipment.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore the work <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="mailto:monishpiraimudi@gmail.com">Start a conversation <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#projects">Explore selected research <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="resume.html">View resume <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note" aria-label="Research principles">
+          <span>01<strong>Forecast with uncertainty</strong></span>
+          <span>02<strong>Ground every diagnosis</strong></span>
+          <span>03<strong>Keep humans in the loop</strong></span>
         </div>
       </div>
-      <div class="hero-visual" aria-label="Illustration of a monitored additive manufacturing layer">
-        <div class="visual-index">01 / PROCESS SIGNAL</div>
-        <div class="signal-art">
-          <span class="scan-line"></span>
-          <span class="signal-point p1"></span><span class="signal-point p2"></span><span class="signal-point p3"></span>
-          <span class="signal-point p4"></span><span class="signal-point p5"></span><span class="signal-point p6"></span>
-          <span class="layer layer-back"></span><span class="layer layer-mid"></span><span class="layer layer-front"></span>
-          <div class="art-label label-top">IR / LAYER 034</div>
-          <div class="art-label label-bottom">SPATTER FIELD <strong>85.4 F1</strong></div>
+      <div class="hero-visual">
+        <div class="hero-console">
+          <div class="console-header"><span>Equipment intelligence / system 01</span><span>Forecast + diagnosis</span></div>
+          <div class="console-chart">
+            <svg viewBox="0 0 520 240" role="img" aria-labelledby="chart-title chart-desc">
+              <title id="chart-title">Equipment degradation forecast</title>
+              <desc id="chart-desc">Observed multichannel sensor signals lead into a forecast horizon and a flagged degradation region.</desc>
+              <defs>
+                <linearGradient id="forecast-fill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#e45b39" stop-opacity=".22"/>
+                  <stop offset="1" stop-color="#e45b39" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <g stroke="#284449" stroke-width="1">
+                <path d="M20 45H500M20 90H500M20 135H500M20 180H500"/>
+                <path d="M20 25V200M116 25V200M212 25V200M308 25V200M404 25V200M500 25V200"/>
+              </g>
+              <path d="M368 30H500V200H368Z" fill="url(#forecast-fill)"/>
+              <path d="M370 25V200" stroke="#e45b39" stroke-dasharray="4 5"/>
+              <path d="M20 164C48 158 62 168 86 151S124 142 146 147 181 133 202 141 240 117 261 127 297 109 319 119 349 99 370 105" fill="none" stroke="#7ed6c8" stroke-width="3"/>
+              <path d="M20 183C54 176 73 184 99 172S145 174 168 158 209 165 235 150 280 151 303 139 344 141 370 126" fill="none" stroke="#517d81" stroke-width="2"/>
+              <path d="M370 105C392 95 402 108 420 87S451 81 466 59 487 53 500 38" fill="none" stroke="#e45b39" stroke-width="3" stroke-dasharray="6 5"/>
+              <path d="M370 126C396 119 414 124 435 105S470 104 500 77" fill="none" stroke="#7b8fa2" stroke-width="2" stroke-dasharray="5 5"/>
+              <circle cx="370" cy="105" r="5" fill="#0c2428" stroke="#7ed6c8" stroke-width="3"/>
+              <circle cx="500" cy="38" r="5" fill="#e45b39"/>
+              <text class="chart-label" x="20" y="20">OBSERVED SENSOR WINDOW</text>
+              <text class="chart-label" x="370" y="224">FORECAST HORIZON</text>
+              <text class="chart-value" x="408" y="55">Drift detected</text>
+            </svg>
+          </div>
+          <div class="console-stats">
+            <div><strong>10+</strong><span>Years of logs</span></div>
+            <div><strong>31</strong><span>Sensor channels</span></div>
+            <div><strong>800+</strong><span>Equipment runs</span></div>
+          </div>
+          <div class="agent-trace">
+            <div class="agent-trace-top"><span>Grounded reasoning layer</span><span>Human review required</span></div>
+            <p><strong>Signal → evidence → hypothesis.</strong> Forecasts connect to an equipment knowledge graph so an SLM agent can retrieve evidence, compare causes, and defer when the evidence is inconclusive.</p>
+          </div>
         </div>
-        <p class="visual-caption">A portfolio built around the feedback loop: observe → explain → improve.</p>
+        <p class="hero-caption">A research framework for long-horizon monitoring and explainable root-cause analysis.</p>
       </div>
     </section>
 
-    <section class="ticker" aria-label="Areas of practice">
-      <div class="ticker-track shell">
-        <span>METAL AM</span><i>✳</i><span>PROCESS MONITORING</span><i>✳</i><span>MATERIALS CHARACTERIZATION</span><i>✳</i><span>ML / COMPUTER VISION</span><i>✳</i><span>METAL AM</span><i>✳</i><span>PROCESS MONITORING</span>
+    <div class="focus-strip" aria-label="Core research areas">
+      <div class="shell focus-track">
+        <span>Time-series foundation models</span>
+        <span>Small language model agents</span>
+        <span>Predictive maintenance</span>
+        <span>Optimization + control</span>
+      </div>
+    </div>
+
+    <section id="about" class="section shell">
+      <div class="about-statement">
+        <div>
+          <p class="section-kicker">01 / About me</p>
+          <h2>Building intelligence for <em>physical systems.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p class="about-lead">I am a mechanical engineering researcher at Carnegie Mellon University working across machine learning, manufacturing science, and control.</p>
+          <p>My current research asks two connected questions: can we forecast equipment degradation when failures are rare, and can a compact language model help an engineer identify the cause without inventing evidence? To answer them, I build sensor-data pipelines, evaluate time-series representations, and design retrieval systems grounded in equipment knowledge.</p>
+          <p>My earlier work in infrared process monitoring, robotics, and corrosion engineering taught me to connect model outputs to physical measurements. I value clear baselines, honest evaluation, and systems that remain useful outside a notebook.</p>
+        </div>
+      </div>
+      <div class="research-pillars">
+        <article class="pillar">
+          <span class="pillar-number">01 / FORECAST</span>
+          <h3>Long-horizon reliability</h3>
+          <p>Time-series foundation models and TS-JEPA architectures for degradation forecasting under extreme class imbalance.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-number">02 / EXPLAIN</span>
+          <h3>Grounded SLM agents</h3>
+          <p>Ontological knowledge graphs, retrieval-augmented generation, and multi-agent workflows for evidence-based diagnosis.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-number">03 / IMPROVE</span>
+          <h3>Decision and control</h3>
+          <p>Optimal stopping, adaptive tokenization, and optimization-based policies that turn predictions into timely actions.</p>
+        </article>
+      </div>
+      <div class="skill-band" aria-label="Technical skills">
+        <span>Python</span><span>PyTorch</span><span>JAX</span><span>Time-series modeling</span><span>SLM agents</span><span>Knowledge-graph RAG</span><span>OpenCV</span><span>Bayesian optimization</span><span>Optimal control</span><span>DOE</span><span>ROS2</span><span>Semiconductor systems</span>
       </div>
     </section>
 
-    <section id="about" class="section shell about-section">
-      <div class="section-heading">
-        <p class="section-number">01</p>
-        <h2>About</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-intro">
-          <p class="display-copy">I work at the intersection of <span class="highlight">manufacturing physics</span> and intelligent systems.</p>
-          <p>My current research at Carnegie Mellon University focuses on making metal additive manufacturing more observable and more controllable. I enjoy the full arc of an engineering question: designing a process, building the experiment, analyzing the signal, and communicating what the result means for people who depend on the part.</p>
-          <p>That perspective comes from moving between L-PBF and WAAM research, corrosion and microscopy labs, and robotic systems integration. The common thread is practical rigor: a better measurement should lead to a better decision.</p>
-        </div>
-        <div class="about-aside">
-          <div class="metric-card"><strong>4.0</strong><span>CMU graduate GPA<br>Mechanical Engineering — Research</span></div>
-          <div class="metric-card"><strong>4+</strong><span>published / in-progress<br>research directions</span></div>
-          <div class="metric-card"><strong>85%</strong><span>F1 score in L-PBF<br>spatter localization</span></div>
-        </div>
-      </div>
-      <div class="skill-band" aria-label="Core capabilities">
-        <span>Metal additive manufacturing</span><span>Infrared video analysis</span><span>DOE + SPC</span><span>SEM / XRD / EDS</span><span>Python + PyTorch</span><span>ROS2 systems</span>
-      </div>
-    </section>
-
-    <section id="experience" class="section section-tinted">
+    <section id="projects" class="section section-tinted">
       <div class="shell">
-        <div class="section-heading split-heading">
-          <div><p class="section-number">02</p><h2>Experience</h2></div>
-          <p class="section-note">Design validation, systems integration, and research that holds up outside the lab.</p>
+        <div class="section-heading">
+          <div><p class="section-kicker">02 / Selected work</p><h2>Four projects.<br>One engineering goal.</h2></div>
+          <p class="section-intro">Make complex systems more reliable. Each case study states the <strong>social need, objective, method, individual contribution, measured result, and limitations</strong>.</p>
         </div>
+        <div class="project-grid">
+          <a class="project-card" href="project-predictive-maintenance.html">
+            <div class="project-visual"><img src="assets/media/predictive-maintenance.svg" alt="Time-series forecast connected to an equipment knowledge graph" loading="lazy"></div>
+            <div class="project-content">
+              <div class="project-meta"><span class="project-number">01 / Current research</span><span>2026—Present</span></div>
+              <h3>Forecasting degradation. Grounding the diagnosis.</h3>
+              <p>Time-series foundation models and edge-deployable SLM agents for predictive maintenance and root-cause analysis in semiconductor tools.</p>
+              <div class="tag-row"><span>TSFM + TS-JEPA</span><span>SLM agents</span><span>KG-RAG</span></div>
+              <div class="project-outcome"><span>10+ years · 800+ runs · 31 channels</span><span aria-hidden="true">→</span></div>
+            </div>
+          </a>
+
+          <a class="project-card" href="project-lpbf-spatter.html">
+            <div class="project-visual"><img src="assets/media/lpbf-ir-detection.png" alt="Infrared video frame comparing detected spatter with ground-truth locations" loading="lazy"></div>
+            <div class="project-content">
+              <div class="project-meta"><span class="project-number">02 / Process monitoring</span><span>2025—Present</span></div>
+              <h3>Real-time spatter detection in infrared video.</h3>
+              <p>A Bayesian-optimized computer vision pipeline that detects, tracks, and characterizes L-PBF spatter without sacrificing real-time throughput.</p>
+              <div class="tag-row"><span>OpenCV</span><span>Optuna</span><span>Kalman tracking</span></div>
+              <div class="project-outcome"><span>95.2% precision · 42.13 FPS</span><span aria-hidden="true">→</span></div>
+            </div>
+          </a>
+
+          <a class="project-card" href="project-emio-control.html">
+            <div class="project-visual contain"><img src="assets/media/emio-policy-architecture.png" alt="Implicit policy architecture with state and action encoders feeding an energy model" loading="lazy"></div>
+            <div class="project-content">
+              <div class="project-meta"><span class="project-number">03 / Learning + control</span><span>2026</span></div>
+              <h3>Implicit policies for generalizable soft-robot control.</h3>
+              <p>An energy-based imitation-learning policy paired with cross-entropy optimization for pick-and-place control of an Emio Labs robot.</p>
+              <div class="tag-row"><span>Behavior cloning</span><span>CEM</span><span>SOFA</span></div>
+              <div class="project-outcome"><span>Zero-shot demonstration · Master Prize</span><span aria-hidden="true">→</span></div>
+            </div>
+          </a>
+
+          <a class="project-card" href="project-undergraduate-research.html">
+            <div class="project-visual"><img src="assets/media/undergraduate-research.svg" alt="Coated lightweight alloy and electrochemical test results" loading="lazy"></div>
+            <div class="project-content">
+              <div class="project-meta"><span class="project-number">04 / Undergraduate research</span><span>2022—2025</span></div>
+              <h3>Protecting lightweight alloys in corrosive environments.</h3>
+              <p>Three first-author publications spanning corrosion-resistant surface treatments and a review of nanoparticle-reinforced magnesium composites.</p>
+              <div class="tag-row"><span>EIS + PDP</span><span>SEM / EDS</span><span>DOE</span></div>
+              <div class="project-outcome"><span>3 publications · Up to 20× polarization resistance</span><span aria-hidden="true">→</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section shell">
+      <div class="experience-layout">
+        <div><p class="section-kicker">03 / Experience</p><h2>Research grounded in real systems.</h2></div>
         <div class="timeline">
           <article class="timeline-item">
-            <div class="timeline-meta"><span>JUL 2024 — JUL 2025</span><span>VENLO, NETHERLANDS · HYBRID</span></div>
-            <div class="timeline-body">
-              <div><h3>Robotic Systems Engineering Intern</h3><p class="company">Aerovista Dynamics</p></div>
-              <div class="timeline-detail">
-                <p>Led mechanical design and system integration for a pilot mobile AGV platform supporting urban delivery operations.</p>
-                <ul class="compact-list">
-                  <li>Owned the design-validation workflow for a 2-axis gimbaled payload module in SolidWorks and ANSYS; testing achieved <strong>&lt;5° sway</strong>.</li>
-                  <li>Designed the module control PCB from schematics through layout and integration.</li>
-                  <li>Integrated LiDAR + IMU 2D SLAM, ROS2 Nav2, and EKF fusion for terrain-aware navigation.</li>
-                </ul>
-              </div>
+            <div class="timeline-date">May 2026—Present<br>Pittsburgh, PA</div>
+            <div>
+              <h3>Research Assistant</h3>
+              <p class="company">Panat Lab · Carnegie Mellon University</p>
+              <ul>
+                <li>Develop forecasting and diagnostic systems for semiconductor equipment using <strong>10+ years of multichannel process data</strong>.</li>
+                <li>Build edge-deployable SLM agents, ontological knowledge graphs, and hierarchical multi-agent workflows for root-cause analysis and design of experiments.</li>
+              </ul>
             </div>
           </article>
           <article class="timeline-item">
-            <div class="timeline-meta"><span>APR 2025 — SEP 2025</span><span>COCHIN, INDIA</span></div>
-            <div class="timeline-body">
-              <div><h3>Entrepreneur-in-Residence</h3><p class="company">Plant Lipids Private Limited</p></div>
-              <div class="timeline-detail">
-                <p>Selected as a top-five national hackathon finalist and led on-site research into novel functional food formulations at Aurea Biolabs.</p>
-                <ul class="compact-list">
-                  <li>Implemented processing strategies that increased nutritional value <strong>3×</strong> and reduced process lead time by <strong>25%</strong>.</li>
-                  <li>Translated experimental observations into practical recommendations for a product-facing team.</li>
-                </ul>
-              </div>
+            <div class="timeline-date">Jul 2024—Jul 2025<br>Venlo, Netherlands</div>
+            <div>
+              <h3>Robotic Systems Engineering Intern</h3>
+              <p class="company">Aerovista Dynamics · Hybrid</p>
+              <ul>
+                <li>Led mechanical design and integration of a pilot mobile AGV and a two-axis gimbaled payload module; validation achieved <strong>&lt;5° sway</strong>.</li>
+                <li>Integrated LiDAR and IMU localization with ROS2 Nav2 and EKF fusion for terrain-aware autonomous navigation.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">Aug 2025—Present<br>Carnegie Mellon</div>
+            <div>
+              <h3>Course Assistant</h3>
+              <p class="company">Solid Mechanics · Crafted Matter · Material Selection</p>
+              <p>Support laboratory instruction, project feedback, and problem-solving sessions, including hands-on ANSYS injection-molding simulations.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="section shell">
-      <div class="section-heading split-heading">
-        <div><p class="section-number">03</p><h2>Selected work</h2></div>
-        <p class="section-note">A research portfolio organized around the questions that make advanced manufacturing useful.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card project-featured">
-          <div class="project-visual"><img src="assets/media/rapid-ir.svg" alt="Diagram showing an infrared layer scan with spatter points and a classification signal"></div>
-          <div class="project-content">
-            <div class="project-topline"><span class="project-type">01 · CMU RESEARCH</span><span>2025 — PRESENT</span></div>
-            <h3>RAPID-IR</h3>
-            <p class="project-subtitle">Gradient boosting architecture for L-PBF spatter analysis in infrared video</p>
-            <p>Building a high-speed monitoring pipeline for the AconityMIDI L-PBF system. The work combines a hand-labeled dataset of 300+ infrared frames, spatter localization, digital twins of powder-bed layers, and machine learning for future closed-loop control.</p>
-            <div class="tag-row"><span>Computer vision</span><span>PyTorch</span><span>Process control</span><span>F1 &gt; 85%</span></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-visual visual-waam"><img src="assets/media/waam-corrosion.svg" alt="Diagram showing a WAAM Inconel 718 wall moving from deposition to corrosion characterization"></div>
-          <div class="project-content">
-            <div class="project-topline"><span class="project-type">02 · MATERIALS</span><span>2024 — 2025</span></div>
-            <h3>WAAM IN718</h3>
-            <p class="project-subtitle">High-temperature corrosion characterization of CMT-WAAM Inconel 718</p>
-            <p>Optimized Fronius CMT-WAAM parameters with a Taguchi L9 DOE, then connected build conditions to corrosion behavior through ASTM testing, Vickers microhardness, SEM, XRD, and EDS.</p>
-            <div class="tag-row"><span>WAAM</span><span>Inconel 718</span><span>DOE</span><span>SEM / XRD / EDS</span></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-content">
-            <div class="project-topline"><span class="project-type">03 · SURFACE ENGINEERING</span><span>2023 — 2024</span></div>
-            <h3>PEO × FSW</h3>
-            <p class="project-subtitle">Corrosion resistance and coating morphology of PEO-treated FSW AA7075</p>
-            <p>Connected coating morphology and surface defects to electrochemical performance using SEM/EDS, EIS, and PDP. The optimized process reduced corrosion current by <strong>50%</strong> in the base material and <strong>71%</strong> in the weld zone.</p>
-            <a class="project-link" href="https://doi.org/10.1002/maco.70002" target="_blank" rel="noreferrer">Read the publication <span aria-hidden="true">↗</span></a>
-            <div class="tag-row"><span>AA7075</span><span>PEO</span><span>EIS / PDP</span><span>Corrosion</span></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-content">
-            <div class="project-topline"><span class="project-type">04 · PROCESS + MATERIALS</span><span>2023 — 2024</span></div>
-            <h3>MAO / FSW MAGNESIUM</h3>
-            <p class="project-subtitle">Corrosion analysis of treated ZE41 and ZM21 magnesium alloys</p>
-            <p>Optimized friction-stir-welding tool profiles by analyzing macroscopic defects, then demonstrated a <strong>20×</strong> improvement in polarization resistance for ZM21 and <strong>10×</strong> for ZE41 through micro-arc oxidation.</p>
-            <a class="project-link" href="https://doi.org/10.1088/1402-4896/ad5e42" target="_blank" rel="noreferrer">Read the publication <span aria-hidden="true">↗</span></a>
-            <div class="tag-row"><span>ZE41 / ZM21</span><span>FSW</span><span>MAO</span><span>Electrochemistry</span></div>
-          </div>
-        </article>
-
-        <article class="project-card project-wide">
-          <div class="project-content">
-            <div class="project-topline"><span class="project-type">05 · COMPOSITES</span><span>2022 — 2023</span></div>
-            <h3>HfB₂-REINFORCED ZE41</h3>
-            <p class="project-subtitle">Development and analysis of microparticle-reinforced magnesium matrix composites</p>
-            <p>Led an institute-funded project fabricating HfB₂-reinforced ZE41 microcomposites through ultrasonic stir casting. Taguchi L9 optimization produced a <strong>25%</strong> increase in hardness and tensile strength.</p>
-            <a class="project-link" href="https://doi.org/10.1080/02670836.2023.2194745" target="_blank" rel="noreferrer">Read the review publication <span aria-hidden="true">↗</span></a>
-            <div class="tag-row"><span>Composite processing</span><span>Ultrasonic stir casting</span><span>Taguchi DOE</span></div>
-          </div>
-          <div class="project-index-large">05</div>
-        </article>
-      </div>
-    </section>
-
-    <section id="research" class="section section-dark">
-      <div class="shell research-grid">
-        <div>
-          <p class="section-number">04</p>
-          <h2>Research<br><span class="muted-accent">with a reason.</span></h2>
-          <p class="research-lede">My goal is not just to detect a defect. It is to make the next build, next part, or next design decision more trustworthy.</p>
-          <div class="research-loop"><span>01<br><b>Observe</b></span><i>→</i><span>02<br><b>Explain</b></span><i>→</i><span>03<br><b>Improve</b></span></div>
+    <section id="publications" class="section section-tinted">
+      <div class="shell">
+        <div class="section-heading">
+          <div><p class="section-kicker">04 / Publications + education</p><h2>Evidence beyond<br>the portfolio.</h2></div>
+          <p class="section-intro">First-author research on lightweight materials and surface engineering. Each title links to its publisher-verified DOI record.</p>
         </div>
-        <div class="research-list">
-          <article class="research-item"><span class="research-year">2025</span><div><h3>Effect of plasma electrolytic oxidation on corrosion behaviour of friction stir welded AA7075 aluminium alloy</h3><p>Materials and Corrosion · <a href="https://doi.org/10.1002/maco.70002" target="_blank" rel="noreferrer">DOI 10.1002/maco.70002 ↗</a></p></div></article>
-          <article class="research-item"><span class="research-year">2024</span><div><h3>A surface and corrosion characterisation of micro arc oxidation treated friction stir welded ZM21 and ZE41 magnesium alloy</h3><p>Physica Scripta · <a href="https://doi.org/10.1088/1402-4896/ad5e42" target="_blank" rel="noreferrer">DOI 10.1088/1402-4896/ad5e42 ↗</a></p></div></article>
-          <article class="research-item"><span class="research-year">2023</span><div><h3>Manufacturing and characterisation of magnesium composites reinforced by nanoparticles: A review</h3><p>Materials Science and Technology · <a href="https://doi.org/10.1080/02670836.2023.2194745" target="_blank" rel="noreferrer">DOI 10.1080/02670836.2023.2194745 ↗</a></p></div></article>
-          <article class="research-item patent-item"><span class="research-year">PATENT</span><div><h3>Stretchair: modular wheelchair–stretcher system for emergency care</h3><p>Indian Patent Office · Application No. 202441072996 · Published, pending approval</p></div></article>
+        <div class="background-grid">
+          <div class="publication-list">
+            <article class="publication-item">
+              <span class="publication-year">2025</span>
+              <div><h3>Effect of Plasma Electrolytic Oxidation on Corrosion Behaviour of Friction Stir Welded AA7075 Aluminium Alloy</h3><p>P. Monish et al. · Materials and Corrosion, 76(11), 1709–1720</p><a href="https://doi.org/10.1002/maco.70002" target="_blank" rel="noreferrer">DOI 10.1002/maco.70002 ↗</a></div>
+            </article>
+            <article class="publication-item">
+              <span class="publication-year">2024</span>
+              <div><h3>A surface and corrosion characterisation of micro arc oxidation treated friction stir welded ZM21 and ZE41 magnesium alloy: a comparison study</h3><p>P. Monish et al. · Physica Scripta, 99(8), 085940</p><a href="https://doi.org/10.1088/1402-4896/ad5e42" target="_blank" rel="noreferrer">DOI 10.1088/1402-4896/ad5e42 ↗</a></div>
+            </article>
+            <article class="publication-item">
+              <span class="publication-year">2023</span>
+              <div><h3>Manufacturing and characterisation of magnesium composites reinforced by nanoparticles: A review</h3><p>P. Monish et al. · Materials Science and Technology, 39(15), 1858–1876</p><a href="https://doi.org/10.1080/02670836.2023.2194745" target="_blank" rel="noreferrer">DOI 10.1080/02670836.2023.2194745 ↗</a></div>
+            </article>
+          </div>
+          <div class="education-list">
+            <article class="education-card">
+              <div class="education-year">2025—2027 · Pittsburgh, PA</div>
+              <h3>Carnegie Mellon University</h3>
+              <p>M.S. in Mechanical Engineering — Research</p>
+              <strong>4.0 / 4.0 GPA</strong>
+              <p>Deep Learning · Computer Vision · Advanced Optimization · Modern Control Theory</p>
+            </article>
+            <article class="education-card">
+              <div class="education-year">2021—2025 · Chennai, India</div>
+              <h3>Anna University</h3>
+              <p>B.E. in Mechanical Engineering · Honors in Robotics</p>
+              <strong>8.385 / 10 GPA</strong>
+              <p>Robot Dynamics and Control · Computer Vision · Manufacturing Technology</p>
+            </article>
+          </div>
         </div>
       </div>
-    </section>
-
-    <section id="education" class="section shell education-section">
-      <div class="section-heading"><p class="section-number">05</p><h2>Education</h2></div>
-      <div class="education-grid">
-        <article class="education-card primary-education"><div class="education-year">2025 — 2027</div><h3>Carnegie Mellon University</h3><p>Master of Science in Mechanical Engineering — Research</p><strong>4.0 / 4.0 GPA</strong><div class="coursework">Additive Lab · ML/AI for Engineers · Solid Mechanics · Modern Control Theory · Advanced Optimization</div></article>
-        <article class="education-card"><div class="education-year">2021 — 2025</div><h3>Anna University</h3><p>Bachelor of Engineering (Honors) in Mechanical Engineering, specialization in Robotics</p><strong>8.385 / 10 GPA</strong><div class="coursework">Finite Element Analysis · Manufacturing Technology · CAD/CAE · Design for Manufacturability</div></article>
-      </div>
-      <div class="toolkit"><div class="toolkit-label">Working toolkit</div><p><b>Manufacturing</b> L-PBF · WAAM · FSW · CNC · DOE · SPC</p><p><b>Code</b> Python · NumPy · SciPy · Pandas · PyTorch · OpenCV · C++ · CUDA · ROS2</p><p><b>Analysis</b> SolidWorks · ANSYS · MATLAB/Simulink · Minitab · MasterCAM · SEM · XRD · EDS · EIS · PDP</p></div>
     </section>
 
     <section id="contact" class="contact-section">
       <div class="shell contact-inner">
-        <div><p class="section-number">06</p><h2>Let’s build a<br><span class="accent-text">better signal.</span></h2></div>
-        <div class="contact-copy"><p>I’m looking for research and engineering teams working on additive manufacturing, process monitoring, advanced materials, or intelligent production systems.</p><a class="email-link" href="mailto:monishpiraimudi@gmail.com">monishpiraimudi@gmail.com <span aria-hidden="true">↗</span></a><div class="contact-links"><a href="https://www.linkedin.com/in/monishpiraimudi" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="resume.html">One-page resume ↗</a><a href="memo.html">Design memo ↗</a></div></div>
+        <div><p class="section-kicker">05 / Contact</p><h2>Let’s make intelligent systems <em>more dependable.</em></h2></div>
+        <div class="contact-copy">
+          <p>I am interested in research collaborations and engineering teams working on predictive maintenance, foundation models for time series, language-model agents, and intelligent control.</p>
+          <a class="email-link" href="mailto:monishpiraimudi@gmail.com">monishpiraimudi@gmail.com ↗</a>
+          <div class="contact-links"><a href="https://www.linkedin.com/in/monishpiraimudi" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/monish-piraimudi" target="_blank" rel="noreferrer">GitHub ↗</a><a href="memo.html">Justification memo ↗</a></div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="shell footer-inner"><span>© 2026 Monish Piraimudi</span><span>Designed for research that moves.</span><a href="#main-content">Back to top ↑</a></div></footer>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>© 2026 Monish Piraimudi</span><span>Forecast · Explain · Improve</span><a href="#main-content">Back to top ↑</a></div>
+  </footer>
 </body>
 </html>

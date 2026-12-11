@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Surface engineering for lightweight alloys</title>
+  <desc id="desc">A plasma electrolytic oxidation coating protects a friction stir welded alloy while electrochemical measurements show improved corrosion resistance.</desc>
+  <rect width="1200" height="650" fill="#e7ede8"/>
+  <g stroke="#d0dad4" stroke-width="1"><path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M0 600H1200"/><path d="M150 0V650M300 0V650M450 0V650M600 0V650M750 0V650M900 0V650M1050 0V650"/></g>
+  <g transform="translate(90 100)">
+    <path d="M0 265L380 140 550 220 170 350Z" fill="#b8c4c2" stroke="#102a2e" stroke-width="3"/>
+    <path d="M0 265V330L170 415V350Z" fill="#8ea09e" stroke="#102a2e" stroke-width="3"/>
+    <path d="M170 350V415L550 285V220Z" fill="#718785" stroke="#102a2e" stroke-width="3"/>
+    <path d="M0 248L380 123 550 203 170 333Z" fill="#175cd3" fill-opacity=".8" stroke="#0d3f9e" stroke-width="3"/>
+    <path d="M0 230L380 105 550 185 170 315Z" fill="#7ed6c8" fill-opacity=".8" stroke="#0b7d75" stroke-width="3"/>
+    <path d="M230 170L315 262" stroke="#f3f6f2" stroke-width="6" stroke-dasharray="9 8"/>
+    <g fill="#e45b39"><circle cx="90" cy="70" r="9"/><circle cx="170" cy="48" r="7"/><circle cx="260" cy="30" r="10"/><circle cx="350" cy="55" r="7"/><circle cx="440" cy="92" r="9"/></g>
+    <g stroke="#e45b39" stroke-width="3" stroke-dasharray="6 7"><path d="M90 80V160M170 58V130M260 40V100M350 65V120M440 102V155"/></g>
+    <text x="0" y="465" fill="#566a6d" font-family="monospace" font-size="17" letter-spacing="2">PEO / MAO SURFACE TREATMENT</text>
+  </g>
+  <g transform="translate(720 105)">
+    <text x="0" y="0" fill="#175cd3" font-family="monospace" font-size="17" letter-spacing="2">MEASURED IMPROVEMENT</text>
+    <g font-family="sans-serif" fill="#102a2e"><text x="0" y="85" font-size="68" font-weight="600">71%</text><text x="0" y="120" font-size="19">Lower corrosion current</text><text x="0" y="148" font-size="16" fill="#566a6d">PEO-treated AA7075 weld</text></g>
+    <path d="M0 190H390" stroke="#bdcbc4"/>
+    <g font-family="sans-serif" fill="#102a2e"><text x="0" y="275" font-size="68" font-weight="600">20×</text><text x="0" y="310" font-size="19">Polarization resistance</text><text x="0" y="338" font-size="16" fill="#566a6d">MAO-treated ZM21</text></g>
+    <path d="M0 380H390" stroke="#bdcbc4"/>
+    <g font-family="monospace" font-size="16" fill="#566a6d"><text x="0" y="425">EIS + PDP + SEM / EDS</text><text x="0" y="460">3 FIRST-AUTHOR PAPERS</text></g>
+  </g>
+</svg>

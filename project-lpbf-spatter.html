@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bayesian-optimized computer vision for real-time spatter detection and tracking in laser powder bed fusion infrared video.">
+  <title>L-PBF Spatter Detection — Monish Piraimudi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header"><div class="shell nav-wrap"><a class="wordmark" href="index.html"><span class="wordmark-mark">MP</span><span class="wordmark-text">Monish Piraimudi<small>Manufacturing + Physical AI</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="index.html#about">About</a><a href="index.html#projects" aria-current="page">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#publications">Publications</a><a class="nav-resume" href="resume.html">Resume <span aria-hidden="true">↗</span></a></nav></div></header>
+
+  <main id="main-content">
+    <section class="case-hero shell">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html#projects">Selected work</a><span>/</span><span>02 · L-PBF process monitoring</span></nav>
+      <div class="case-heading-grid">
+        <div class="case-heading">
+          <p class="case-label">Bayesian-optimized computer vision</p>
+          <h1>Real-time spatter detection in <em>infrared video.</em></h1>
+          <p>A high-throughput pipeline for detecting, tracking, and characterizing laser powder bed fusion spatter to support future process-control decisions.</p>
+          <div class="tag-row"><span>OpenCV</span><span>Optuna</span><span>LoG ensembles</span><span>Kalman tracking</span></div>
+        </div>
+        <dl class="case-facts">
+          <div><dt>My role</dt><dd>Dataset annotation, detector design, optimization, tracking, and evaluation</dd></div>
+          <div><dt>Timeline</dt><dd>August 2025—Present</dd></div>
+          <div><dt>Platform</dt><dd>AconityMIDI · FLIR A655sc LWIR</dd></div>
+          <div><dt>Output</dt><dd>MS&T 2026 conference presentation</dd></div>
+        </dl>
+      </div>
+      <figure class="case-hero-media contain"><img src="assets/media/lpbf-ir-detection.png" alt="Validation frame comparing detector outputs with hand-labeled spatter centroids"><figcaption>Example validation frame: true positives, false positives, and missed ground-truth points are shown separately. The frame-level scores above are illustrative; the best aggregate validation scores appear below.</figcaption></figure>
+    </section>
+
+    <section class="metric-strip shell" aria-label="Project at a glance">
+      <div class="metric"><strong>95.2%</strong><span>Best validation precision</span></div>
+      <div class="metric"><strong>87.5%</strong><span>Best validation recall</span></div>
+      <div class="metric"><strong>42.13</strong><span>Best throughput / FPS</span></div>
+      <div class="metric"><strong>2–3×</strong><span>Faster than Faster R-CNN</span></div>
+    </section>
+
+    <div class="case-layout shell">
+      <aside class="case-toc"><div class="case-toc-inner"><h2>Case study</h2><nav aria-label="On this page"><a href="#context">Context + social value</a><a href="#objective">Research objective</a><a href="#methods">Methods + my role</a><a href="#results">Results</a><a href="#evaluation">Evaluation + next steps</a></nav><h2>Skills demonstrated</h2><div class="tag-row"><span>Python</span><span>Computer vision</span><span>Bayesian HPO</span><span>Tracking</span><span>Evaluation</span></div></div></aside>
+      <article class="case-content">
+        <section id="context">
+          <p class="section-kicker">01 / Introduction</p>
+          <h2>Make a fast process observable</h2>
+          <p>Laser powder bed fusion can produce complex metal parts, but ejected spatter may redeposit on the powder bed and contribute to lack-of-fusion defects. Undetected process instability can waste feedstock, machine time, and energy.</p>
+          <p>Infrared video captures spatter across a wide field of view. Deep-learning detectors can localize it, but their latency and data requirements complicate real-time monitoring. The engineering need is therefore not only accurate detection; it is accurate detection at the speed of the process.</p>
+        </section>
+        <section id="objective">
+          <p class="section-kicker">02 / Objective</p>
+          <h2>Detect, track, and verify in real time</h2>
+          <div class="objective-box"><p>Develop a detector that identifies spatter in infrared video, tracks particles across frames, and estimates landing locations and size while maintaining <strong>real-time throughput and measurable accuracy</strong>.</p></div>
+        </section>
+        <section id="methods">
+          <p class="section-kicker">03 / Methods</p>
+          <h2>Classical vision, optimized as a system</h2>
+          <h3>Data and experimental setup</h3>
+          <p>I assembled a dataset of <strong>300+ annotated infrared frames</strong> from an AconityMIDI L-PBF system. A top-down FLIR A655sc long-wave infrared camera recorded 640 × 480 pixel video at 30 FPS across nominal and keyholing regimes.</p>
+          <h3>Detection and optimization</h3>
+          <p>The pipeline normalizes each frame and removes the scan line before applying multiscale Laplacian-of-Gaussian blob detectors. Ensemble layers suppress noise, and later layers learn from particles missed by earlier layers. A logistic regressor classifies candidates, while Optuna-based Bayesian hyperparameter optimization searches detector scales and thresholds.</p>
+          <h3>Tracking and physical analysis</h3>
+          <p>Hungarian matching associates detections between frames, and a Kalman filter tracks particle motion. The resulting thermal histories support landing-location maps and cooling-rate analysis. A lumped-capacitance model relates cooling behavior to particle size.</p>
+          <p><strong>My contribution:</strong> I annotated the dataset, implemented the detection and tracking pipeline, optimized its parameters, compared it with Faster R-CNN, and evaluated transfer to another machine and material.</p>
+        </section>
+        <section id="results">
+          <p class="section-kicker">04 / Results</p>
+          <h2>High precision without a neural-network latency penalty</h2>
+          <p>The best validation configuration achieved <strong>95.2% precision and 87.5% recall</strong>. Its best throughput was 42.13 FPS; a 200-frame comparison recorded approximately 41.4 FPS for the LoG detector versus 16.2 FPS for Faster R-CNN at comparable detector performance.</p>
+          <figure class="case-figure"><img src="assets/media/lpbf-throughput.png" alt="Per-frame latency and throughput comparison between the LoG detector and Faster R-CNN" loading="lazy"><figcaption>Measured latency over 200 frames and the corresponding throughput summary. Lower latency enables the LoG pipeline to process more frames per second.</figcaption></figure>
+          <p>After brightness and contrast adjustment, transfer testing on an <strong>EOS M290 with Al-Si-10Mg</strong> achieved 85% precision and 83% recall. This test changed the machine, powder, and geometry, providing an initial measure of portability.</p>
+          <p>Thermal tracking produced a median estimated detection size of 85.6 μm despite a camera resolution of 237 μm per pixel. Sticky-plate verification, however, measured a <strong>37.2% mean size error</strong>, which limits the current sizing claim.</p>
+        </section>
+        <section id="evaluation">
+          <p class="section-kicker">05 / Discussion + evaluation</p>
+          <h2>Strong detection; sizing still needs work</h2>
+          <p>The project met its detection and throughput objectives: the detector localized most spatter with high precision and ran two to three times faster than the neural-network baseline. Transfer results show promise but depend on image adjustment and a second nonlinear melt-pool removal step.</p>
+          <p>Performance falls for hazy, small particles, and the sticky-plate error shows that cooling-based size estimates are not yet reliable enough for closed-loop control. Future work will expand annotation across machines and regimes, improve faint-particle recall, and calibrate thermal size estimates against physical measurements. These limitations define the next experiments rather than being hidden behind a single F1 score.</p>
+        </section>
+      </article>
+    </div>
+
+    <section class="next-project"><div class="shell"><a href="project-emio-control.html"><div><small>Next project · 03 / Learning + control</small><strong>Implicit policies for generalizable soft-robot control</strong></div><span class="arrow" aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>© 2026 Monish Piraimudi</span><span>Forecast · Explain · Improve</span><a href="index.html#projects">All projects ↑</a></div></footer>
+</body>
+</html>

@@ -1,40 +1,32 @@
 (() => {
-  const root = document.documentElement;
-  const themeToggle = document.querySelector('.theme-toggle');
   const menuToggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('#site-nav');
 
-  const storedTheme = localStorage.getItem('mp-theme');
-  if (storedTheme === 'light') root.dataset.theme = 'light';
+  if (!menuToggle || !nav) return;
 
-  const updateThemeLabel = () => {
-    if (!themeToggle) return;
-    const isLight = root.dataset.theme === 'light';
-    themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
-    themeToggle.title = isLight ? 'Switch to dark mode' : 'Switch to light mode';
+  const closeMenu = () => {
+    nav.classList.remove('is-open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.textContent = 'Menu';
   };
 
-  themeToggle?.addEventListener('click', () => {
-    const isLight = root.dataset.theme === 'light';
-    if (isLight) delete root.dataset.theme;
-    else root.dataset.theme = 'light';
-    localStorage.setItem('mp-theme', isLight ? 'dark' : 'light');
-    updateThemeLabel();
-  });
-
-  menuToggle?.addEventListener('click', () => {
+  menuToggle.addEventListener('click', () => {
     const isOpen = nav.classList.toggle('is-open');
     menuToggle.setAttribute('aria-expanded', String(isOpen));
     menuToggle.textContent = isOpen ? 'Close' : 'Menu';
   });
 
-  nav?.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('is-open');
-      menuToggle?.setAttribute('aria-expanded', 'false');
-      if (menuToggle) menuToggle.textContent = 'Menu';
-    });
+  nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') closeMenu();
   });
 
-  updateThemeLabel();
+  document.addEventListener('click', (event) => {
+    if (!nav.contains(event.target) && !menuToggle.contains(event.target)) closeMenu();
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 780) closeMenu();
+  });
 })();

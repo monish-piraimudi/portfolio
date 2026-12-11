@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Implicit behavioral cloning and cross-entropy optimization for generalizable pick-and-place control of an Emio Labs soft robot.">
+  <title>Soft-Robot Control with Implicit Policies — Monish Piraimudi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header"><div class="shell nav-wrap"><a class="wordmark" href="index.html"><span class="wordmark-mark">MP</span><span class="wordmark-text">Monish Piraimudi<small>Manufacturing + Physical AI</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="index.html#about">About</a><a href="index.html#projects" aria-current="page">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#publications">Publications</a><a class="nav-resume" href="resume.html">Resume <span aria-hidden="true">↗</span></a></nav></div></header>
+
+  <main id="main-content">
+    <section class="case-hero shell">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html#projects">Selected work</a><span>/</span><span>03 · Soft-robot control</span></nav>
+      <div class="case-heading-grid">
+        <div class="case-heading">
+          <p class="case-label">Imitation learning + advanced optimization</p>
+          <h1>Implicit policies for <em>generalizable soft-robot control.</em></h1>
+          <p>An energy-based behavioral-cloning policy that learns from demonstrations and uses the cross-entropy method to select feasible motor commands.</p>
+          <div class="tag-row"><span>Implicit behavior cloning</span><span>Cross-entropy method</span><span>SOFA</span><span>Sim-to-real</span></div>
+        </div>
+        <dl class="case-facts">
+          <div><dt>My role</dt><dd>Policy development, optimization, simulation, and hardware validation with Dan Jung</dd></div>
+          <div><dt>Timeline</dt><dd>January—May 2026</dd></div>
+          <div><dt>Course</dt><dd>24-786 · Advanced Optimization for Engineering</dd></div>
+          <div><dt>Recognition</dt><dd>Master Prize · Emio Labs Creation Contest 2026</dd></div>
+        </dl>
+      </div>
+      <figure class="case-hero-media contain"><img src="assets/media/emio-policy-architecture.png" alt="Implicit policy architecture with state and action encoders and a learned energy landscape"><figcaption>The implicit policy encodes a 17-dimensional observed state and four candidate motor angles, then assigns each state-action pair a learned compatibility score.</figcaption></figure>
+    </section>
+
+    <section class="metric-strip shell" aria-label="Project at a glance">
+      <div class="metric"><strong>0.0211</strong><span>Test cross-entropy loss</span></div>
+      <div class="metric"><strong>17-D</strong><span>Observed robot state</span></div>
+      <div class="metric"><strong>4-D</strong><span>Candidate motor action</span></div>
+      <div class="metric"><strong>1</strong><span>Unseen target demonstrated</span></div>
+    </section>
+
+    <div class="case-layout shell">
+      <aside class="case-toc"><div class="case-toc-inner"><h2>Case study</h2><nav aria-label="On this page"><a href="#context">Context + social value</a><a href="#objective">Design objective</a><a href="#methods">Design + my role</a><a href="#results">Results</a><a href="#evaluation">Evaluation + next steps</a></nav><h2>Skills demonstrated</h2><div class="tag-row"><span>PyTorch</span><span>Optimization</span><span>Control</span><span>Simulation</span><span>Teamwork</span></div></div></aside>
+      <article class="case-content">
+        <section id="context">
+          <p class="section-kicker">01 / Introduction</p>
+          <h2>Flexible robots need flexible decisions</h2>
+          <p>Soft robots can conform to delicate objects and operate safely near people, making them valuable for assistive devices, compliant grippers, and biomedical systems. Their flexibility also creates nonlinear dynamics, uncertain internal states, and changing deformation limits.</p>
+          <p>A controller that repeats one learned trajectory may fail when those limits change. Safe operation requires alternative paths that respect the robot’s current condition. This makes control both a learning problem and an optimization problem.</p>
+        </section>
+        <section id="objective">
+          <p class="section-kicker">02 / Design objective</p>
+          <h2>Learn preferences, then search for actions</h2>
+          <div class="objective-box"><p>Develop an implicit imitation-learning controller that learns action preferences from demonstrations and uses <strong>cross-entropy optimization to select low-energy motor commands</strong>. Validate whether the policy can perform a pick-and-place task at a target absent from the training demonstrations.</p></div>
+        </section>
+        <section id="methods">
+          <p class="section-kicker">03 / Design + implementation</p>
+          <h2>Separate representation from action selection</h2>
+          <h3>Learn an energy landscape</h3>
+          <p>The policy contains three shared neural networks: a state encoder, an action encoder, and an energy head. The observed state includes tool and object positions, relative displacements, gripper opening, and an object-held flag. Each candidate action contains four motor angles.</p>
+          <p>The encoders produce a joint 192-dimensional representation. The energy head maps that representation to one scalar score. Lower energy indicates greater compatibility with the demonstrations; it does not represent physical strain energy.</p>
+          <h3>Optimize candidate motor commands</h3>
+          <p>The cross-entropy method samples candidate motor angles, scores them with the learned energy model, retains the lowest-energy candidates, and updates the sampling distribution around those candidates. Repeating this process selects a command without requiring an explicit inverse-kinematics model.</p>
+          <h3>Train in simulation and test on hardware</h3>
+          <p>We trained the implicit policy through behavioral cloning on demonstrations generated in Emio Labs’ Simulation Open Framework Architecture environment. We then deployed the learned policy to the physical Emio robot for zero-shot pick-and-place validation.</p>
+          <p><strong>My contribution:</strong> As Team OptiScotty, Dan Jung and I developed the controller and optimization workflow, ran the simulation experiments, and validated the resulting policy on the robot. The project was also presented for 24-696 Professional Communication in Engineering.</p>
+        </section>
+        <section id="results">
+          <p class="section-kicker">04 / Results</p>
+          <h2>Fast convergence and an unseen-goal demonstration</h2>
+          <p>Training and validation losses dropped sharply during the early epochs. The recorded <strong>test cross-entropy loss was 0.0211</strong>, indicating that the learned energy model fit the demonstration distribution closely.</p>
+          <figure class="case-figure"><img src="assets/media/emio-convergence.png" alt="Training and validation cross-entropy loss converging over 60 epochs with a test loss of 0.0211" loading="lazy"><figcaption>Implicit behavioral-cloning loss across 60 training epochs. Training and validation curves converge without a widening validation gap.</figcaption></figure>
+          <p>The controller completed a pick-and-place demonstration at a <strong>position not present in the training dataset</strong>. This zero-shot result supported the design premise that learning state-action compatibility can offer more flexible action selection than replaying a fixed trajectory.</p>
+          <p>The project received the <strong>Master Prize in the Emio Labs Creation Contest 2026</strong>, recognizing the complete learning, optimization, and hardware demonstration.</p>
+        </section>
+        <section id="evaluation">
+          <p class="section-kicker">05 / Discussion + evaluation</p>
+          <h2>A promising demonstration, not a generalization guarantee</h2>
+          <p>The design was effective for the stated objective: it converged quickly and completed a zero-shot hardware demonstration. The result shows feasibility, but one unseen target and a low demonstration loss do not establish robust performance across objects, deformation limits, or disturbances.</p>
+          <p>A stronger evaluation would repeat trials across a grid of unseen targets, report success rate and path constraint violations, and compare against explicit behavioral cloning and model-based control. Testing under changed stiffness and object geometry would show whether the learned energy landscape supports the safe adaptability that motivated the project.</p>
+        </section>
+      </article>
+    </div>
+
+    <section class="next-project"><div class="shell"><a href="project-undergraduate-research.html"><div><small>Next project · 04 / Undergraduate research</small><strong>Protecting lightweight alloys in corrosive environments</strong></div><span class="arrow" aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>© 2026 Monish Piraimudi</span><span>Forecast · Explain · Improve</span><a href="index.html#projects">All projects ↑</a></div></footer>
+</body>
+</html>

@@ -1,60 +1,33 @@
-# Monish Piraimudi — Engineering Portfolio
+# Monish Piraimudi — Research Portfolio
 
-A production-ready static portfolio for additive manufacturing research, process monitoring, advanced materials, and intelligent manufacturing systems.
+A static GitHub Pages portfolio focused on predictive maintenance, time-series foundation models, small language model agents, and intelligent control for physical systems.
 
-## What is included
+## Pages
 
-- `index.html` — responsive single-page portfolio with Hero, About, Experience, Projects, Research, Education, and Contact sections.
-- `resume.html` — print-friendly one-page resume view.
-- `memo.html` — one-page design justification memo addressed to Professor Wolfe.
-- `style.css` — all responsive styling, dark/light theme variables, print rules, and shared document styles.
-- `site.js` — minimal JavaScript for the mobile menu and theme toggle.
-- `assets/media/` — lightweight SVG project visuals that work without a build step.
-- `assets/Monish-Piraimudi-Resume.pdf` — downloadable source resume PDF.
+- `index.html` — introduction, four featured projects, experience, publications, education, and contact.
+- `project-predictive-maintenance.html` — TSFM forecasting and grounded SLM-agent research.
+- `project-lpbf-spatter.html` — real-time L-PBF infrared-video monitoring.
+- `project-emio-control.html` — implicit imitation learning and soft-robot control.
+- `project-undergraduate-research.html` — three first-author undergraduate publications.
+- `resume.html` — skills-first, print-friendly one-page resume.
+- `memo.html` — justification memo addressed to Recruitia Jobness.
 
-The site uses only HTML, CSS, vanilla JavaScript, and local SVG assets. There is no npm install, bundler, or compilation step.
+The four project case studies explicitly document social value, objectives, methods, individual contributions, results, and evaluation. Quantitative claims come from the supplied resume, research presentations, and publisher DOI metadata.
+
+## Technology
+
+The site uses HTML, CSS, and vanilla JavaScript with local images and SVG figures. There is no build step or package installation. Internal links use relative paths for GitHub Pages compatibility.
 
 ## Run locally
 
-From this folder, start any simple local server. For example, with Python installed:
+From this directory, run:
 
 ```text
 python -m http.server 8000
 ```
 
-Then open `http://localhost:8000` in a browser. Opening `index.html` directly also works, but a local server is closer to the GitHub Pages environment.
+Open `http://localhost:8000`. To create a one-page PDF resume, print `resume.html` using US Letter paper and the included print styles.
 
-## Publish on GitHub Pages
+## Deploy
 
-1. Create or sign in to a GitHub account at [github.com](https://github.com/).
-2. Select **New repository**. Use a name such as `monish-piraimudi-portfolio`. Choose Public, and do not add a second README if you are uploading this folder.
-3. In this folder, initialize Git and commit the site:
-
-   ```text
-   git init
-   git add .
-   git commit -m "Create additive manufacturing portfolio"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/monish-piraimudi-portfolio.git
-   git push -u origin main
-   ```
-
-   Replace `YOUR-USERNAME` and the repository name with your own values.
-
-4. In the GitHub repository, open **Settings → Pages**.
-5. Under **Build and deployment**, set **Source** to **Deploy from a branch**, choose `main` and the `/ (root)` folder, then select **Save**.
-6. Wait for the Pages workflow to finish. GitHub will display the live URL in the Pages settings panel. For a project repository it will normally look like `https://YOUR-USERNAME.github.io/monish-piraimudi-portfolio/`.
-
-All internal links and assets use relative paths, so the site works from that repository subpath without any URL rewrites.
-
-## Updating the site
-
-Edit the text in `index.html`, `resume.html`, or `memo.html`, replace the SVGs in `assets/media/` if you create new project graphics, then run:
-
-```text
-git add .
-git commit -m "Update portfolio content"
-git push
-```
-
-GitHub Pages will redeploy automatically after the push.
+The site is designed for the `main` branch and repository root. In GitHub, open **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`.
